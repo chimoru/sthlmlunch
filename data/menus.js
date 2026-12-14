@@ -15,12 +15,12 @@
  * Sidan matchar då på veckodagsnamn istället — vi hittar inte på datum.
  */
 window.MENUS = {
-  "fetched": "2026-12-13T22:46:09Z",
+  "fetched": "2026-12-14T02:38:47Z",
   "week": 51,
   "restaurants": {
     "man-in-the-moon": {
       "status": "ok",
-      "fetched": "2026-12-13T22:46:09Z",
+      "fetched": "2026-12-14T02:38:47Z",
       "week": 51,
       "priceInfo": "Dagens Lunch 165 kr Inkl. salladsbuffé och kaffe · Serveras vardagar kl 11.00-14.00",
       "days": [
@@ -109,7 +109,7 @@ window.MENUS = {
       ]
     },
     "sue-ellen": {
-      "status": "ok",
+      "status": "stale",
       "fetched": "2026-12-13T22:46:09Z",
       "week": 50,
       "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 7/12 - 11/12 11:00 - 14:00",
@@ -209,7 +209,7 @@ window.MENUS = {
       ]
     },
     "adria": {
-      "status": "ok",
+      "status": "stale",
       "fetched": "2026-12-13T22:46:09Z",
       "week": 50,
       "priceInfo": "Lunch tisdag - fredag 11:30-14:00 · Hembakad focaccia och olivolja ingår i lunchen · Dagens 165:- · Hela veckan 155:-",
