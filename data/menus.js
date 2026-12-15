@@ -15,12 +15,12 @@
  * Sidan matchar då på veckodagsnamn istället — vi hittar inte på datum.
  */
 window.MENUS = {
-  "fetched": "2026-12-14T02:38:47Z",
+  "fetched": "2026-12-15T01:22:47Z",
   "week": 51,
   "restaurants": {
     "man-in-the-moon": {
       "status": "ok",
-      "fetched": "2026-12-14T02:38:47Z",
+      "fetched": "2026-12-15T01:22:47Z",
       "week": 51,
       "priceInfo": "Dagens Lunch 165 kr Inkl. salladsbuffé och kaffe · Serveras vardagar kl 11.00-14.00",
       "days": [
@@ -109,22 +109,22 @@ window.MENUS = {
       ]
     },
     "sue-ellen": {
-      "status": "stale",
-      "fetched": "2026-12-13T22:46:09Z",
-      "week": 50,
-      "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 7/12 - 11/12 11:00 - 14:00",
+      "status": "ok",
+      "fetched": "2026-12-15T01:22:47Z",
+      "week": 51,
+      "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 14/12 - 18/12 11:00 - 14:00",
       "days": [
         {
           "weekday": "Måndag",
           "dishes": [
             {
-              "name": "Helstekt fläskfilé",
-              "desc": "grönpepparsås, bakad tomat, kålrostad potatis (L)",
+              "name": "Grillad opanerad fläskschnitzel",
+              "desc": "café de paris-sås, bönor, örtpommes (L)",
               "price": "160:-"
             },
             {
-              "name": "Vitvinspocherad kolja",
-              "desc": "grädde, purjolök, räkor, dill, potatis (L)",
+              "name": "Citronångad hokifilé",
+              "desc": "brynt smör, pepparrot, dill, räkor, potatis (L)",
               "price": "160:-"
             }
           ]
@@ -138,8 +138,8 @@ window.MENUS = {
               "price": "160:-"
             },
             {
-              "name": "Flundra, fylld med västerbottenost och lax",
-              "desc": "hummersås, dill, lök, citronkokt potatis (Ä,L)",
+              "name": "Flundra, fylld med vannameiräkor & lax",
+              "desc": "lime- & kokossås, friterade nudlar, spenat, potatis (L,Ä,G)",
               "price": "160:-"
             }
           ]
@@ -148,13 +148,13 @@ window.MENUS = {
           "weekday": "Onsdag",
           "dishes": [
             {
-              "name": "Pepparstekt majskyckling",
-              "desc": "BBQ-sås, ranchdressing, friterad nypt potatis (L,Ä)",
+              "name": "Tempererad slaktarbiff",
+              "desc": "balsamicosky, gräddkokt potatis, örter (L)",
               "price": "160:-"
             },
             {
-              "name": "Dragon- & parmesanstekt kapkummel",
-              "desc": "cherryvinägersås, picklad gurka, dillkrossad potatis (G,L)",
+              "name": "Dillhalstrad nilaborre",
+              "desc": "vitt vin, grädde, blomkål, ruccola, potatis (L)",
               "price": "160:-"
             }
           ]
@@ -163,13 +163,13 @@ window.MENUS = {
           "weekday": "Torsdag",
           "dishes": [
             {
-              "name": "Nattbakad högrev",
-              "desc": "calvadossås, rödlök, chutney, provençalsk potatis",
+              "name": "Bacon- & cheddarfylld pannbiff",
+              "desc": "dragonvinägersås, råstekt potatis (L,Ä,G)",
               "price": "160:-"
             },
             {
-              "name": "Körvelhalstrad sejrygg",
-              "desc": "vitvinssås, kräftstjärtar, dill, lök, tomatkokt potatis (L)",
+              "name": "Chimichuristekt sejrygg",
+              "desc": "limeaioli, kål, vitt vin, smör, tomatkokt potatis (L,Ä)",
               "price": "160:-"
             }
           ]
@@ -183,8 +183,8 @@ window.MENUS = {
               "price": "170:-"
             },
             {
-              "name": "Grillad gösfilé",
-              "desc": "rödbetor, lök, kapris, spenat, potatis (L)",
+              "name": "Halstrad lax",
+              "desc": "noilly prat-sås, vannameiräkor, basilika, parmesan, krossad potatis (L)",
               "price": "170:-"
             }
           ]
@@ -198,28 +198,28 @@ window.MENUS = {
         },
         {
           "name": "VEGETARISK",
-          "desc": "Ljummen couscoussallad, grönsaker, fetaost, tomatcoulis",
+          "desc": "Varm quinoasallad, ostronskivling, ruccola, het tomatsalsa",
           "price": ""
         },
         {
           "name": "SOULFOOD",
-          "desc": "Sue Ellens Gulasch, gurka, smetana, potatis",
+          "desc": "Texas hot Chili, gräddfil, ost, isberg, tomat, lök, tortilla (L,G)",
           "price": ""
         }
       ]
     },
     "adria": {
-      "status": "stale",
-      "fetched": "2026-12-13T22:46:09Z",
-      "week": 50,
+      "status": "ok",
+      "fetched": "2026-12-15T01:22:47Z",
+      "week": 51,
       "priceInfo": "Lunch tisdag - fredag 11:30-14:00 · Hembakad focaccia och olivolja ingår i lunchen · Dagens 165:- · Hela veckan 155:-",
       "days": [
         {
           "weekday": "Tisdag",
           "dishes": [
             {
-              "name": "Rostat kalvkött",
-              "desc": "med slungad haricots verts, potatispuré, pepparsås.",
+              "name": "Stekt Regnbågsfilé",
+              "desc": "siciliansk grönsakscaponata på tomat, aubergine, zucchini, lök, paprika, pinjenötter, roasted broccoli.",
               "price": "165:-"
             }
           ]
@@ -228,8 +228,8 @@ window.MENUS = {
           "weekday": "Onsdag",
           "dishes": [
             {
-              "name": "La Norma",
-              "desc": "Färska Maccheroni, friterad aubergine, tomatsås, vitlök, basilika, ricotta salata.",
+              "name": "Färska tagliatelle med hjortragu",
+              "desc": "tomat, enbär, lök, smör, Parmigiano.",
               "price": "165:-"
             }
           ]
@@ -238,8 +238,8 @@ window.MENUS = {
           "weekday": "Torsdag",
           "dishes": [
             {
-              "name": "Färska Maccheroni",
-              "desc": "med nöt- och fläskragu, morot, lök, selleri, tomatsås, örter, Parmigiano.",
+              "name": "Scaloppine",
+              "desc": "Bankat kalvkött stekt med mjöl, smör, citron. Serveras med rostad potatis och fänkål.",
               "price": "165:-"
             }
           ]
@@ -248,8 +248,8 @@ window.MENUS = {
           "weekday": "Fredag",
           "dishes": [
             {
-              "name": "Porchetta",
-              "desc": "Rullad och grillad fläsksida med öter, stekt savoykål med chili, vitlök, skysås, karamelliserat äpple.",
+              "name": "Allo scoglio",
+              "desc": "Spaghetti med musslor, scampi, bläckfisk, tomat, chili, vitlök.",
               "price": "165:-"
             }
           ]
@@ -270,11 +270,6 @@ window.MENUS = {
           "name": "Insalata di Pollo",
           "desc": "Blandsallad med datterinitomater, morot, rädisa, friterad kyckling, chilimajonäs, Parmigiano, krutonger.",
           "price": "155:-"
-        },
-        {
-          "name": "Fettuccine al Tartufo Bianco",
-          "desc": "Hemgjorda fettuccine, smör, Parmigiano, vit tryffel.",
-          "price": "365:-"
         }
       ]
     },
