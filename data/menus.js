@@ -15,21 +15,26 @@
  * Sidan matchar då på veckodagsnamn istället — vi hittar inte på datum.
  */
 window.MENUS = {
-  "fetched": "2026-12-16T02:11:56Z",
-  "week": 51,
+  "fetched": "2026-12-20T13:11:49Z",
+  "week": 52,
   "restaurants": {
     "man-in-the-moon": {
       "status": "ok",
-      "fetched": "2026-12-16T02:11:56Z",
-      "week": 51,
+      "fetched": "2026-12-20T13:11:49Z",
+      "week": 52,
       "priceInfo": "Dagens Lunch 165 kr Inkl. salladsbuffé och kaffe · Serveras vardagar kl 11.00-14.00",
       "days": [
         {
           "weekday": "Måndag",
           "dishes": [
             {
-              "name": "Rödvinsbrässerad högrev",
-              "desc": "med rostade rotfrukter och potatispuré",
+              "name": "Panerad kyckling",
+              "desc": "med parmesancréme och ugnsrostad potatis",
+              "price": "165 kr"
+            },
+            {
+              "name": "Fiskgryta",
+              "desc": "med saffran, räkor och aioli",
               "price": "165 kr"
             }
           ]
@@ -38,13 +43,13 @@ window.MENUS = {
           "weekday": "Tisdag",
           "dishes": [
             {
-              "name": "Panerad kyckling",
-              "desc": "med basilikacréme och stekt ris",
+              "name": "Fläskkarré",
+              "desc": "med äppelsky, brysselkål och potatisstomp",
               "price": "165 kr"
             },
             {
-              "name": "Cajunkryddad koljafilé",
-              "desc": "med räkceviche, grillad paprika och sötpotatis",
+              "name": "Laxpasta",
+              "desc": "med spenat, vitt vin och grädde",
               "price": "165 kr"
             }
           ]
@@ -53,36 +58,19 @@ window.MENUS = {
           "weekday": "Onsdag",
           "dishes": [
             {
-              "name": "Wallenbergare",
-              "desc": "med skirat smör, lingon, gröna ärtor och potatispuré",
+              "name": "Pytt Bellman",
+              "desc": "med stekt ägg, saltgurka och rödbetor",
               "price": "165 kr"
             }
           ]
         },
         {
           "weekday": "Torsdag",
-          "dishes": [
-            {
-              "name": "Fläsklägg",
-              "desc": "med rotmos, skånsk senap och persiljesky",
-              "price": "165 kr"
-            },
-            {
-              "name": "Sprödbakad torsk",
-              "desc": "med skagenröra, fänkålssallad och kokt potatis",
-              "price": "165 kr"
-            }
-          ]
+          "dishes": []
         },
         {
           "weekday": "Fredag",
-          "dishes": [
-            {
-              "name": "Pasta",
-              "desc": "med högrevsragu, kantareller, soltorkade tomater och hyvlad parmesan",
-              "price": "165 kr"
-            }
-          ]
+          "dishes": []
         }
       ],
       "always": [
@@ -102,15 +90,15 @@ window.MENUS = {
           "price": "210 kr"
         },
         {
-          "name": "Ricotta- och spenatfylld tortellini",
-          "desc": "med basilikasås och parmesan",
+          "name": "Risotto",
+          "desc": "med råstekt blomkål",
           "price": "175 kr"
         }
       ]
     },
     "sue-ellen": {
       "status": "ok",
-      "fetched": "2026-12-16T02:11:56Z",
+      "fetched": "2026-12-20T13:11:49Z",
       "week": 51,
       "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 14/12 - 18/12 11:00 - 14:00",
       "days": [
@@ -124,7 +112,7 @@ window.MENUS = {
             },
             {
               "name": "Citronångad hokifilé",
-              "desc": "brynt smör, pepparrot, dill, räkor, potatis (L)",
+              "desc": "brynt smör, pepparrot, dill, räkor, potatis",
               "price": "160:-"
             }
           ]
@@ -210,7 +198,7 @@ window.MENUS = {
     },
     "adria": {
       "status": "ok",
-      "fetched": "2026-12-16T02:11:56Z",
+      "fetched": "2026-12-20T13:11:49Z",
       "week": 51,
       "priceInfo": "Lunch tisdag - fredag 11:30-14:00 · Hembakad focaccia och olivolja ingår i lunchen · Dagens 165:- · Hela veckan 155:-",
       "days": [
