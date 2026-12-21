@@ -15,12 +15,12 @@
  * Sidan matchar då på veckodagsnamn istället — vi hittar inte på datum.
  */
 window.MENUS = {
-  "fetched": "2026-12-20T13:11:49Z",
+  "fetched": "2026-12-21T14:56:29Z",
   "week": 52,
   "restaurants": {
     "man-in-the-moon": {
       "status": "ok",
-      "fetched": "2026-12-20T13:11:49Z",
+      "fetched": "2026-12-21T14:56:29Z",
       "week": 52,
       "priceInfo": "Dagens Lunch 165 kr Inkl. salladsbuffé och kaffe · Serveras vardagar kl 11.00-14.00",
       "days": [
@@ -98,27 +98,29 @@ window.MENUS = {
     },
     "sue-ellen": {
       "status": "ok",
-      "fetched": "2026-12-20T13:11:49Z",
-      "week": 51,
-      "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 14/12 - 18/12 11:00 - 14:00",
+      "fetched": "2026-12-21T14:56:29Z",
+      "week": 52,
+      "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 21/12 - 22/12 11:00 - 14:00",
       "days": [
         {
           "weekday": "Måndag",
+          "date": "2026-12-21",
           "dishes": [
             {
-              "name": "Grillad opanerad fläskschnitzel",
-              "desc": "café de paris-sås, bönor, örtpommes (L)",
+              "name": "Medelhavsryddad helstekt fläskfilé",
+              "desc": "rött vin, syltlök, harricots verts, persiljerostad potatis",
               "price": "160:-"
             },
             {
-              "name": "Citronångad hokifilé",
-              "desc": "brynt smör, pepparrot, dill, räkor, potatis",
+              "name": "Dillstekt hokifilé",
+              "desc": "parmesancrème, picklad lök, spenatslungad potatis (L,Ä)",
               "price": "160:-"
             }
           ]
         },
         {
           "weekday": "Tisdag",
+          "date": "2026-12-22",
           "dishes": [
             {
               "name": "(varje tisdag) Wallenbergare",
@@ -126,54 +128,9 @@ window.MENUS = {
               "price": "160:-"
             },
             {
-              "name": "Flundra, fylld med vannameiräkor & lax",
-              "desc": "lime- & kokossås, friterade nudlar, spenat, potatis (L,Ä,G)",
+              "name": "Rödtunga, fylld med räkor & lax",
+              "desc": "hummersås, dill, lök, citronkokt potatis",
               "price": "160:-"
-            }
-          ]
-        },
-        {
-          "weekday": "Onsdag",
-          "dishes": [
-            {
-              "name": "Tempererad slaktarbiff",
-              "desc": "balsamicosky, gräddkokt potatis, örter (L)",
-              "price": "160:-"
-            },
-            {
-              "name": "Dillhalstrad nilaborre",
-              "desc": "vitt vin, grädde, blomkål, ruccola, potatis (L)",
-              "price": "160:-"
-            }
-          ]
-        },
-        {
-          "weekday": "Torsdag",
-          "dishes": [
-            {
-              "name": "Bacon- & cheddarfylld pannbiff",
-              "desc": "dragonvinägersås, råstekt potatis (L,Ä,G)",
-              "price": "160:-"
-            },
-            {
-              "name": "Chimichuristekt sejrygg",
-              "desc": "limeaioli, kål, vitt vin, smör, tomatkokt potatis (L,Ä)",
-              "price": "160:-"
-            }
-          ]
-        },
-        {
-          "weekday": "Fredag",
-          "dishes": [
-            {
-              "name": "(varje fredag) Helstekt tempererad oxfilé",
-              "desc": "bearnaisesås, marinerade bönor, pommes frites (Ä)",
-              "price": "170:-"
-            },
-            {
-              "name": "Halstrad lax",
-              "desc": "noilly prat-sås, vannameiräkor, basilika, parmesan, krossad potatis (L)",
-              "price": "170:-"
             }
           ]
         }
@@ -186,18 +143,18 @@ window.MENUS = {
         },
         {
           "name": "VEGETARISK",
-          "desc": "Varm quinoasallad, ostronskivling, ruccola, het tomatsalsa",
+          "desc": "Krämig skogssvampspasta, parmesan, ruccola (G,L)",
           "price": ""
         },
         {
           "name": "SOULFOOD",
-          "desc": "Texas hot Chili, gräddfil, ost, isberg, tomat, lök, tortilla (L,G)",
+          "desc": "julledig",
           "price": ""
         }
       ]
     },
     "adria": {
-      "status": "ok",
+      "status": "stale",
       "fetched": "2026-12-20T13:11:49Z",
       "week": 51,
       "priceInfo": "Lunch tisdag - fredag 11:30-14:00 · Hembakad focaccia och olivolja ingår i lunchen · Dagens 165:- · Hela veckan 155:-",
