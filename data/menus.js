@@ -15,12 +15,12 @@
  * Sidan matchar då på veckodagsnamn istället — vi hittar inte på datum.
  */
 window.MENUS = {
-  "fetched": "2026-12-21T14:56:29Z",
+  "fetched": "2026-12-22T13:51:58Z",
   "week": 52,
   "restaurants": {
     "man-in-the-moon": {
       "status": "ok",
-      "fetched": "2026-12-21T14:56:29Z",
+      "fetched": "2026-12-22T13:51:58Z",
       "week": 52,
       "priceInfo": "Dagens Lunch 165 kr Inkl. salladsbuffé och kaffe · Serveras vardagar kl 11.00-14.00",
       "days": [
@@ -98,7 +98,7 @@ window.MENUS = {
     },
     "sue-ellen": {
       "status": "ok",
-      "fetched": "2026-12-21T14:56:29Z",
+      "fetched": "2026-12-22T13:51:58Z",
       "week": 52,
       "priceInfo": "Lunchpris Måndag - torsdag 160:- (13:00-14:00 150:- Take Away 145:-) · Fredagar 170:- (13:00-14:00 160:- Take Away 150:-) · 21/12 - 22/12 11:00 - 14:00",
       "days": [
@@ -154,17 +154,17 @@ window.MENUS = {
       ]
     },
     "adria": {
-      "status": "stale",
-      "fetched": "2026-12-20T13:11:49Z",
-      "week": 51,
+      "status": "ok",
+      "fetched": "2026-12-22T13:51:58Z",
+      "week": 52,
       "priceInfo": "Lunch tisdag - fredag 11:30-14:00 · Hembakad focaccia och olivolja ingår i lunchen · Dagens 165:- · Hela veckan 155:-",
       "days": [
         {
           "weekday": "Tisdag",
           "dishes": [
             {
-              "name": "Stekt Regnbågsfilé",
-              "desc": "siciliansk grönsakscaponata på tomat, aubergine, zucchini, lök, paprika, pinjenötter, roasted broccoli.",
+              "name": "Saltimbocca - Stekt Kalv tritip",
+              "desc": "med Parmaskinka, smör, salvia, vitt vin. Serveras med rostad potatis och broccoli.",
               "price": "165:-"
             }
           ]
@@ -173,31 +173,19 @@ window.MENUS = {
           "weekday": "Onsdag",
           "dishes": [
             {
-              "name": "Färska tagliatelle med hjortragu",
-              "desc": "tomat, enbär, lök, smör, Parmigiano.",
+              "name": "La Carbonara",
+              "desc": "Spaghetti, guanciale, pecorino romano, äggula, svartpeppar.",
               "price": "165:-"
             }
           ]
         },
         {
           "weekday": "Torsdag",
-          "dishes": [
-            {
-              "name": "Scaloppine",
-              "desc": "Bankat kalvkött stekt med mjöl, smör, citron. Serveras med rostad potatis och fänkål.",
-              "price": "165:-"
-            }
-          ]
+          "dishes": []
         },
         {
           "weekday": "Fredag",
-          "dishes": [
-            {
-              "name": "Allo scoglio",
-              "desc": "Spaghetti med musslor, scampi, bläckfisk, tomat, chili, vitlök.",
-              "price": "165:-"
-            }
-          ]
+          "dishes": []
         }
       ],
       "always": [
